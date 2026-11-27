@@ -1,0 +1,9 @@
+# SpendWise
+
+SpendWise is a personal expense, income, and monthly budget tracking web application built with React, TypeScript, Vite, and Tailwind CSS.
+
+## Local Development
+
+```bash
+npm install
+npm run dev
